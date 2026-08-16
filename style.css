@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8caca;
+}
+
+.form-container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px 20px;
+    background-color: #add8f0;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px gray;
+}
+
+h1 {
+    text-align: center;
+    color: #263238;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: 1px solid blue;
+    font-size: 16px;
+}
+
+button {
+    background-color: #1600b8;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #000080;
+}
+
+#ageResult {
+    font-size: 16px;
+    margin-top: 5px;
+}
